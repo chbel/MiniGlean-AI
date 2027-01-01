@@ -2,7 +2,7 @@
 
 **Ask your company's documents a question and get an answer with the exact passage it came from.** A multi-tenant, full-stack RAG application built with .NET 10, React 19, PostgreSQL and open-weight AI models.
 
-![CI](https://github.com/chbel/MiniGlean/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/chbel/MiniGlean-AI/actions/workflows/ci.yml/badge.svg)
 
 [Technical guide (English)](README_EN.md) · [Guide technique (français)](README_FR.md)
 
@@ -161,3 +161,7 @@ npm test --prefix frontend
 - Invite links are copied and sent by hand, because the app does not send email. There is no password reset by email either.
 - Questions and the relevant passages are sent to the AI host you configure.
 - `agenticrag-proj/` is the original Python prototype. Its decompose, retrieve and reflect design lives on in the API, and the app no longer uses the folder.
+
+## Origin
+
+MiniGlean began as a shared project, started in [Mouheeb9/MiniGlean](https://github.com/Mouheeb9/MiniGlean). This repository continues it with its full commit history. The pull requests behind merges #1 to #9 are in the [original fork](https://github.com/chbel/MiniGlean/pulls?q=is%3Apr+is%3Amerged).
