@@ -22,3 +22,6 @@ frontend/dist/
 TestResults/
 tools/dev-db/data/
 .claude/
+
+# Personal files, never published
+/Uploads/
